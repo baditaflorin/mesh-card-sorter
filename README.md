@@ -4,7 +4,7 @@
 [![version](https://img.shields.io/badge/version-0.1.0-blue)](https://github.com/baditaflorin/mesh-card-sorter/blob/main/package.json)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
-> A browser-local shared flip-card board.
+> A shared flip-card board: write cards, flip them, sort them into groups.
 
 **Live → https://baditaflorin.github.io/mesh-card-sorter/**
 
